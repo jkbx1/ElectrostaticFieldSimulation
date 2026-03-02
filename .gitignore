@@ -1,0 +1,15 @@
+# Skompilowane pliki i foldery binarne (.NET)
+[Bb]in/
+[Oo]bj/
+
+# Logi z budowania i pliki tekstowe z błędami
+*.log
+build_errors.txt
+build_output.log
+
+# Ustawienia lokalne użytkownika
+*.user
+*.suo
+
+
+.vs/
