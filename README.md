@@ -1,4 +1,4 @@
-# Pole Elektrostatyczne (Electrostatic Field Simulation)
+# Electrostatic Field Simulation
 
 A high-performance interactive Windows Forms application built with C# and .NET 10.0 that simulates electrostatic fields, potential fields, and charged particle trajectories in real-time.
 
@@ -31,7 +31,6 @@ A high-performance interactive Windows Forms application built with C# and .NET 
 2. Open the `.slnx` solution file in Visual Studio, or run in the CLI:
 
 ```bash
-cd "Pole Elektrostatyczne"
 dotnet run --project ElectrostaticField
 ```
 
